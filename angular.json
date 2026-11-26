@@ -60,6 +60,11 @@
         },
         "serve": {
           "builder": "@angular/build:dev-server",
+             "options": {
+              "ssl": true,
+                "sslCert": "localhost.pem",
+                "sslKey": "localhost-key.pem"
+          },
           "configurations": {
             "production": {
               "buildTarget": "RemindMe_Fe:build:production"
