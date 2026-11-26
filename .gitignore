@@ -1,0 +1,138 @@
+# ==========================================
+# Angular 21 + SSR & Node.js
+# ==========================================
+/dist
+/tmp
+/out-tsc
+/bazel-out
+/.angular
+/node_modules
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+pnpm-debug.log*
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# ==========================================
+# Variables de entorno y secretos
+# ==========================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.cert
+
+# ==========================================
+# Testing & Coverage (Vitest / Jasmine / Playwright)
+# ==========================================
+/coverage
+/.nyc_output
+/test-results
+/playwright-report
+/blob-report
+/playwright/.cache
+__screenshots__/
+
+# ==========================================
+# OpenCode & AI Agents (estado local y logs)
+# ==========================================
+# Ignora bases de datos locales, cachés, sesiones y auth de OpenCode
+.opencode/data/
+.opencode/cache/
+.opencode/logs/
+.opencode/sessions/
+.opencode/state/
+.opencode/*.db
+.opencode/*.db-shm
+.opencode/*.db-wal
+.opencode/*.sqlite
+.opencode/*.log
+.opencode/auth.json
+.opencode/credentials.json
+opencode.local.json
+opencode.local.jsonc
+
+# NOTA: NO se ignoran AGENTS.md, opencode.json, ni .opencode/skills/ o .opencode/commands/
+# para que tus reglas, prompts y skills del proyecto queden versionados en Git.
+
+# ==========================================
+# IDEs & Editores (VS Code / JetBrains)
+# ==========================================
+# Ignora configuraciones personales y caché local del editor, pero mantiene
+# extensions.json, launch.json, mcp.json y tasks.json compartidos en .vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/mcp.json
+.vscode/*.code-snippets
+.history/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ==========================================
+# Sistema Operativo (Windows / macOS / Linux)
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*~
+# Compiled output
+/dist
+/tmp
+/out-tsc
+/bazel-out
+
+# Node
+/node_modules
+npm-debug.log
+yarn-error.log
+
+# IDEs and editors
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/mcp.json
+.history/*
+
+# Miscellaneous
+/.angular/cache
+.sass-cache/
+/connect.lock
+/coverage
+/libpeerconnection.log
+testem.log
+/typings
+__screenshots__/
+
+# System files
+.DS_Store
+Thumbs.db
